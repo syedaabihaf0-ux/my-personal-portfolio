@@ -8,7 +8,7 @@ type Milestone = {
   points: string[];
 };
 
-const MILESTONES: Milestone[] = [
+const MILESTONES: [Milestone, ...Milestone[]] = [
   {
     id: "web",
     label: "Web & ICT Foundations",
