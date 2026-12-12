@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { CyberTerminal } from "@/components/CyberTerminal";
 
 const TITLE = "Syeda Abiha Fatima — BS Cyber Security Student";
 const DESC = "Portfolio of Syeda Abiha Fatima, first-semester BS Cyber Security student at Air University, Islamabad.";
@@ -117,6 +118,7 @@ function Index() {
               </ul>
             </div>
           </div>
+          <CyberTerminal />
         </section>
 
         <section id="education" className="py-20">

@@ -30,6 +30,11 @@
  */
 
 @theme inline {
+  --color-terminal: var(--terminal);
+  --color-terminal-foreground: var(--terminal-foreground);
+  --color-terminal-muted: var(--terminal-muted);
+  --color-terminal-prompt: var(--terminal-prompt);
+  --color-terminal-border: var(--terminal-border);
   --font-sans: "Inter", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
   --radius-sm: calc(var(--radius) - 4px);
@@ -75,6 +80,11 @@
 }
 
 :root {
+  --terminal: oklch(0.13 0.03 255);
+  --terminal-foreground: oklch(0.95 0.01 240);
+  --terminal-muted: oklch(0.78 0.03 240);
+  --terminal-prompt: oklch(0.82 0.13 190);
+  --terminal-border: oklch(0.3 0.04 255);
   --radius: 0.75rem;
   --background: oklch(0.17 0.035 255);
   --foreground: oklch(0.96 0.01 240);
@@ -111,6 +121,11 @@
 }
 
 .dark {
+  --terminal: oklch(0.12 0.03 255);
+  --terminal-foreground: oklch(0.95 0.01 240);
+  --terminal-muted: oklch(0.78 0.03 240);
+  --terminal-prompt: oklch(0.82 0.13 190);
+  --terminal-border: oklch(0.3 0.04 255);
   color-scheme: dark;
   --background: oklch(0.129 0.042 264.695);
   --foreground: oklch(0.984 0.003 247.858);
